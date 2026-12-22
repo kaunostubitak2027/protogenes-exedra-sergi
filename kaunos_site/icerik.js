@@ -24,7 +24,7 @@ window.ICERIK = {
     // Tek bir 360° fotoğraf için: 'panorama/foto.jpg'
     // Altı yüzlü yüksek çözünürlük için: [ön, sağ, arka, sol, üst, alt] sırasıyla altı dosya
     bugun: ['panorama/bugun/on.jpg','panorama/bugun/sag.jpg','panorama/bugun/arka.jpg','panorama/bugun/sol.jpg','panorama/bugun/ust.jpg','panorama/bugun/alt.jpg'],
-    gecmis: ['panorama/gecmis/on.jpg','panorama/gecmis/sag.jpg','panorama/gecmis/arka.jpg','panorama/gecmis/sol.jpg','panorama/gecmis/ust.jpg','panorama/gecmis/alt.jpg'],   // heykelli hâli; yoksa '' yaz, "Geçmiş" düğmesi gizlenir
+    gecmis: ['on.jpg','sag.jpg','arka.jpg','sol.jpg','ust.jpg','alt.jpg'],   // heykelli hâli; yoksa '' yaz, "Geçmiş" düğmesi gizlenir
     // Görme engelli ziyaretçiler için ekran okuyucunun okuyacağı betimlemeler
     bugunBetimleme: "Exedranın bugünkü hâli. Yarım daire biçiminde, gri ve beyaz kireçtaşı bloklardan bir oturma bankı var. Bankın arkasındaki kaideler yer yer kırık ve üzerlerinde heykel yok. Arkada büyük kesme taşlarla ve küçük taş dolgularla örülmüş yüksek, yıkık duvarlar yükseliyor. Bankın önündeki zemin yosunlu ve otlu.",
     gecmisBetimleme: "Geçmiş görünümü: exedra, Kaunos'taki asıl yerinde, beş bronz heykeliyle canlandırıldı. Çimenlik bir alanda duruyor; çevrede çıplak ağaçlar, solda taş duvarlı bir su havuzu, ileride kayalık bir tepe var. Heykeller soldan sağa Kydias, Lysias, Protogenes, Euanthis ve Oulias. Etrafına bakmak için görüntüyü sürükleyebilir ya da heykel düğmelerini kullanabilirsin.",
@@ -79,7 +79,7 @@ window.ICERIK = {
       gorsel: 'gorseller/heykel_P4.jpg', ses: '',
       yaw: 122.5, pitch: 8.9, yuzYaw: 122.7, yuzPitch: 15.2,
       gorunus: "Başı ve omuzları bir örtüyle örtülü bir kadın. Kucağında kundaklı bebeğini tutup emziriyor. Giysisi uzun ve bol kıvrımlı, ayakta duruyor.",
-      agizSes: 'ses/p4_agiz.mp3',
+      agizSes: 'p4_agiz.mp3',
       agzindan: "Ben Melanthos'un kızı, Protogenes'in annesi Euanthis'im. Oğlum beni onurlandırmak için bu heykeli dikti. Kucağımda çocuğumu emziriyorum. Büyük bronz heykellerde böyle bir anne pek görülmez. Yazıtım sana seslenir: Ey kadın, bu heykeli görünce sen de çocuğunu dizlerine al. Kaidemdeki üç oyuk, öbürlerinden farklı durduğumu anlatır.",
       metin: "Yazıt, çocuğunu dizine alıp emziren bir anneyi anlatır. Yayın bunu, büyük heykel sanatında çok nadir görülen bir çocuk besleyen anne (kurotrophos) tasviri olarak yorumlar. Kaidesinde diğerlerinden farklı üç büyük oyuk vardır. Bu canlandırmada ayakta emziren bir anne olarak gösterildi.",
       yazit: "Bu heykeli gören kadın, çocuğunu dizlerine alsın ve sevgili göğsünü dudaklarına versin."
@@ -89,7 +89,7 @@ window.ICERIK = {
       gorsel: 'gorseller/heykel_P5.jpg', ses: '',
       yaw: 136.3, pitch: 15.0, yuzYaw: 136.0, yuzPitch: 21.5,
       gorunus: "Gür sakallı, yaşça büyük bir erkek. Himationa sarınmış, bir eliyle yere dayalı uzun bir asa tutuyor.",
-      agizSes: 'ses/p5_agiz.mp3',
+      agizSes: 'p5_agiz.mp3',
       agzindan: "Ben Oulias'ım. Adım, şifa veren Apollon'un bir sıfatından gelir. Yazıtım beni göksel tanrılara bir armağan olarak anar ve sana şöyle seslenir: Yabancı, beni ve oğlumu tanı. Ayaklarım dışa dönük, elimde bir asa var. Sol ayağımın önündeki yuvarlak delik onu tutuyordu. Ömrümü yaşadım, şimdi bronzum oğlumun yanında duruyor.",
       metin: "Ayak izleri, P1'deki gibi hafifçe dışa dönüktür; ayaklar neredeyse paraleldir. Sol ayak ucunun hemen önündeki 5,5 cm çaplı yuvarlak delik bir asa, baston ya da mızrağı tutmuş olabilir. Bu canlandırmada sakallı ve asalı gösterildi.",
       yazit: "Oulias'ın bu heykeli göksel tanrılara bir armağandır. Yabancı, onu ve oğlunu tanı."
