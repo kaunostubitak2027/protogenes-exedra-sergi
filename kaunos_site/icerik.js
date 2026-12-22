@@ -79,6 +79,7 @@ window.ICERIK = {
       gorsel: 'gorseller/heykel_P4.jpg', ses: '',
       yaw: 9.6, pitch: 7.8,
       gorunus: "Başı ve omuzları bir örtüyle örtülü bir kadın. Kucağında kundaklı bebeğini tutup emziriyor. Giysisi uzun ve bol kıvrımlı, ayakta duruyor.",
+      agizSes: 'ses/p4_agiz.mp3',
       agzindan: "Ben Melanthos'un kızı, Protogenes'in annesi Euanthis'im. Oğlum beni onurlandırmak için bu heykeli dikti. Kucağımda çocuğumu emziriyorum. Büyük bronz heykellerde böyle bir anne pek görülmez. Yazıtım sana seslenir: Ey kadın, bu heykeli görünce sen de çocuğunu dizlerine al. Kaidemdeki üç oyuk, öbürlerinden farklı durduğumu anlatır.",
       metin: "Yazıt, çocuğunu dizine alıp emziren bir anneyi anlatır. Yayın bunu, büyük heykel sanatında çok nadir görülen bir çocuk besleyen anne (kurotrophos) tasviri olarak yorumlar. Kaidesinde diğerlerinden farklı üç büyük oyuk vardır. Bu canlandırmada ayakta emziren bir anne olarak gösterildi.",
       yazit: "Bu heykeli gören kadın, çocuğunu dizlerine alsın ve sevgili göğsünü dudaklarına versin."
@@ -88,6 +89,7 @@ window.ICERIK = {
       gorsel: 'gorseller/heykel_P5.jpg', ses: '',
       yaw: 22.4, pitch: 13.3,
       gorunus: "Gür sakallı, yaşça büyük bir erkek. Himationa sarınmış, bir eliyle yere dayalı uzun bir asa tutuyor.",
+      agizSes: 'ses/p5_agiz.mp3',
       agzindan: "Ben Oulias'ım. Adım, şifa veren Apollon'un bir sıfatından gelir. Yazıtım beni göksel tanrılara bir armağan olarak anar ve sana şöyle seslenir: Yabancı, beni ve oğlumu tanı. Ayaklarım dışa dönük, elimde bir asa var. Sol ayağımın önündeki yuvarlak delik onu tutuyordu. Ömrümü yaşadım, şimdi bronzum oğlumun yanında duruyor.",
       metin: "Ayak izleri, P1'deki gibi hafifçe dışa dönüktür; ayaklar neredeyse paraleldir. Sol ayak ucunun hemen önündeki 5,5 cm çaplı yuvarlak delik bir asa, baston ya da mızrağı tutmuş olabilir. Bu canlandırmada sakallı ve asalı gösterildi.",
       yazit: "Oulias'ın bu heykeli göksel tanrılara bir armağandır. Yabancı, onu ve oğlunu tanı."
